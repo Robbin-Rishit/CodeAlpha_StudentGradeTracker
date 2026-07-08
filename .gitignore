@@ -1,0 +1,9 @@
+# Ignore compiled Java classes
+*.class
+
+# Ignore heavy library files 
+*.jar
+
+# Ignore local database/save files
+*.txt
+*.db
